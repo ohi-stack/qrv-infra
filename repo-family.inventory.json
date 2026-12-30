@@ -1,0 +1,3078 @@
+{
+  "snapshotDate": "2026-12-29",
+  "scope": "18 QR-V-named repositories and two identified integrations; default main shallow checkouts, not complete Git histories or every external integration",
+  "repositories": [
+    {
+      "repository": "ohi-stack/acc-adapters",
+      "revision": "cd104a46b0033addb76eee70a332b5acfc718309",
+      "tree": "21143fafd7d227dda1f133b34fd603f3ec59a112",
+      "role": "external-integration",
+      "canonicalOrigin": null,
+      "purpose": "ACC integration declaration; not QR-V runtime",
+      "trackedFileCount": 2,
+      "files": [
+        {
+          "path": ".gitignore",
+          "blob": "9a5acedff56aee2e6731a444d283bf6071c49bcc",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "89f5114fa095120402e12a243dacb05fc16e555c",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/issuer-qrv",
+      "revision": "0263e3778d49aa5446eda145f22cff8deed15c9d",
+      "tree": "0ede484fea7e1b2a5a9d07174a8f38f237381bde",
+      "role": "reference-archive",
+      "canonicalOrigin": null,
+      "purpose": "Legacy Next.js issuer UX; incorrectly connected to API hostname",
+      "trackedFileCount": 84,
+      "files": [
+        {
+          "path": ".eslintrc.json",
+          "blob": "24720cf69de049df67bb26d56a7122a0d36f27aa",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".gitignore",
+          "blob": "9a5acedff56aee2e6731a444d283bf6071c49bcc",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".tmp_head_marker",
+          "blob": "3bddc9c4bece0532a9ee1621862d6627456b33e0",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ab469064191311a98ce5be1be11ac815f6d3ce32",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "134846f6f6c1a7774eb7e82016a755cac6166082",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/[qrvid]/loading.tsx",
+          "blob": "c76fdca906af8c17a317318f0044bea191816b39",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/[qrvid]/page.tsx",
+          "blob": "e99bc99fe3c76c8921e7035ad26a482dc0dca533",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/analytics/page.tsx",
+          "blob": "08a1b61928127b23cbfffecd9c9cffdcbd4e280e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/api-keys/page.tsx",
+          "blob": "943905b50080a90709f75e75959a1416207d85ff",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/audit-logs/page.tsx",
+          "blob": "3fc55183c7d4a096216a7fef641593dbdd683cd3",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/certificates/[qrvid]/page.tsx",
+          "blob": "4f7fcd27034e20eb0db81908d5593db5fd5a01bd",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/certificates/new/page.tsx",
+          "blob": "f3d722ba860a8e42e34b972056e61e83c9bfcdc6",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/certificates/page.tsx",
+          "blob": "9257b3934fb29fd150598b258ce85014c327dcbb",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/dashboard/page.tsx",
+          "blob": "6e7e88db1d87786305233c05754e362a56420a06",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/globals.css",
+          "blob": "a04c8513402b6e58df096e73564446ee0e6175fc",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/issuer-profile/page.tsx",
+          "blob": "75b61d7d163fc5762de5c5a9ce1e8baf8aeee209",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/layout.tsx",
+          "blob": "682dbce89386bfc76443ea78c6cdef73ae0a8194",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/login/page.tsx",
+          "blob": "12375be31afacd94486113cc632e4a9338875c37",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/page.tsx",
+          "blob": "126ed86cca766fa6ce57183b631baac4f237b86c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/qr-codes/page.tsx",
+          "blob": "c3af0b08642512bfedd2edd9860717b6510ed1f9",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/revocations/page.tsx",
+          "blob": "e47b6c08ba00af588a377ca81ccf1e1afc4758ce",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "app/settings/page.tsx",
+          "blob": "831745aa7b60c58a4a30bda6361254b707e91fa8",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/analytics/MetricCard.tsx",
+          "blob": "a610ff4bcd989d1c711a37be80bd11aac2854d1b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/analytics/RegistryHealthCard.tsx",
+          "blob": "d14b038c797d4ae87071c215f68c9619fc7f00fe",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/analytics/StatusBreakdown.tsx",
+          "blob": "b997ff4c2bc4c0da7720b1bc05d71cce95dbcf0a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/analytics/TopRecordsTable.tsx",
+          "blob": "f4bbcb7d84c0d736b59943baabeb61d5d8c6cfb2",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/analytics/VerificationChart.tsx",
+          "blob": "1499519b2622d17004271b66a5ba17cc69c0ab5d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/api-keys/ApiKeysTable.tsx",
+          "blob": "a2f8e8acbc1d1a5274c6019f5500ce04ec06fdbb",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/api-keys/CreateApiKeyModal.tsx",
+          "blob": "9ad998bcff66655cd5338352728d086f5a61cf40",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/audit/AuditEventDrawer.tsx",
+          "blob": "fc3d2c47c1f0674afd2553475344a8600e9c4f12",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/audit/AuditLogTable.tsx",
+          "blob": "8fdd34e922c198cec198537189a290313711651b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/auth/AuthBoundary.tsx",
+          "blob": "e6898edc07ef815ae5fdf6717ae2feb9a2a9a2b7",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/certificates/CertificateDetail.tsx",
+          "blob": "5a27a3f4172beec6c913d1aa1ed194809321d943",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/certificates/CertificateForm.tsx",
+          "blob": "909bad575b538ea0e295687055a6f6053e4bd8f3",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/certificates/CertificateStatusBadge.tsx",
+          "blob": "93cf81d4c0f0562a411228c3c842c7d88cd47a88",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/certificates/CertificateTable.tsx",
+          "blob": "dab0ba484a330b0f2d09640a4f21920a0b5533fa",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/certificates/IssueCertificateWizard.tsx",
+          "blob": "0ded6ec01c141204a5b43a06c639c8f329d8c1e3",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/certificates/QRCodePreview.tsx",
+          "blob": "848c3f06f5503a79e219ad6e856349407e122b82",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/certificates/QRDownloadPanel.tsx",
+          "blob": "c40a810de7022b4cc2e76171ce10731a2ef86926",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/certificates/RecentCertificatesTable.tsx",
+          "blob": "2d15b2f7efe7bd1e3812dda7ab544374650675e6",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/certificates/RecipientForm.tsx",
+          "blob": "2e8de27ab7cbcd0bf2dee47b5dfb2ebc1b2344f7",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/certificates/ReviewIssuePanel.tsx",
+          "blob": "137b26314f3708ffc7bd7d2de0c793e7ff565bb0",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/certificates/RevocationConfirmModal.tsx",
+          "blob": "fb9ddceea64422fa5103063bb6fca65b736ce831",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/certificates/RevokeCertificateForm.tsx",
+          "blob": "528175a45cf9e635dad647e8470cb862ee6f9bb4",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/certificates/VerificationSettingsForm.tsx",
+          "blob": "f420a7bd0b0330f0d932ab08df64edbb1ae7dcaa",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/certificates/VerificationUrlCopy.tsx",
+          "blob": "d12529e599e7ea200c3bd6a4b274503fe484ae67",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/layout/AppShell.tsx",
+          "blob": "a8674c0baae9d7d547964959b056abfe673dc3b1",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/layout/EnvironmentBadge.tsx",
+          "blob": "25815b8e65e456ceeeb53d0b13169f68867a0f09",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/layout/HealthIndicators.tsx",
+          "blob": "d0c301835a3fde1b2916b945b22b668239b52099",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/layout/Sidebar.tsx",
+          "blob": "72ee7d12b0eca0720985758e03c090154d41d70b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/layout/Topbar.tsx",
+          "blob": "5dae9c7fce1218bcb668571ca2e349297c77ae65",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/shared/ui.tsx",
+          "blob": "bc2dc01d0eba1aecb974ab7ed6a4d09b2cd45bb8",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "components/verify/VerifyView.tsx",
+          "blob": "61055543e630ae29996b55cb12185b0af48c5b22",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/qrv-live-domain-smoke-checklist.md",
+          "blob": "4e195398bab334f2a07d16d0837d772acdac295f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/qrv-production-seed.md",
+          "blob": "bb5a9c4ca371cbb6e7c26bb4bb2e5c9a03cecaae",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/qrv-ui-backend-integration-checklist.md",
+          "blob": "17a293c22ecc0a49db5a7131771ba9959d0b787e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "jsconfig.json",
+          "blob": "9c33383354d7fc75c7fd7313a7bcdd08c007548f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "lib/api.ts",
+          "blob": "422a35770dde1652cf4dc7e6a31540ba50941c08",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "lib/mock-data.ts",
+          "blob": "7467e390bd7fb37ae154a0ba7eaa2ef8ed6d3e35",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "lib/normalize.ts",
+          "blob": "d883baad15feeee4b209d3a028757be99f9e6dea",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "lib/use-api-query.ts",
+          "blob": "ce8eaaf38bf7ba5815bde90234e9eaa09ff790f2",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "lib/verification.ts",
+          "blob": "038a7856b89151a380b0aa04fd1a6503720a623e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "middleware.ts",
+          "blob": "109ef801ec4c242abf84a9b109f34b46401c62d6",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "next-env.d.ts",
+          "blob": "1b3be0840f3f6a2bc663b53f4b17d05d2d924df6",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "next.config.ts",
+          "blob": "b3f89f0105135a2a236b13d193794117944f717d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "package-lock.json",
+          "blob": "8bc295dd940addb8564576f45a0ae77cfff7dd1e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "package.json",
+          "blob": "08a985e74aade260f98174b951827885f821aaad",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "public/billing/index.html",
+          "blob": "b9ad3297278c37727d8e12899728eb9e74a31dfe",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "public/dashboard/index.html",
+          "blob": "d7b1396d0c6363acf0adb6386a0b71cd6ba276e6",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "public/verify/certificate-signed.html",
+          "blob": "f9bc31cdaec66802b4d3af5b40d01f53c794d5ae",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "public/verify/certificate.html",
+          "blob": "e16c6b06bf1a944299c7a4692fb069e2d4b24c02",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "public/verify/index.html",
+          "blob": "1409d48e0442db4fe1ee603d1d9e72906cadcebd",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/e2e-smoke.mjs",
+          "blob": "024b049744f8a55665df1b1e7d30b62748f6323c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/validate-prod.mjs",
+          "blob": "401deabcd4f9781f032cde5da8f78c877372f14e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "server.js",
+          "blob": "7f2eb687e54aeec45aba4bdfb381a94e78998f0a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/server.js",
+          "blob": "a4d427d326cdc686f788481693e30520cafdb53d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "tests/api-client.test.ts",
+          "blob": "2ba090013383d67fc2eb113e4a1c74c92fe4271b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "tests/auth-boundary.test.tsx",
+          "blob": "d63ed300225f634f98ca008850ab438128f08011",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "tests/certificate-wizard.test.tsx",
+          "blob": "473d1d77f77b7072fbb73f5c6dcc0181d824088f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "tests/routes.smoke.test.tsx",
+          "blob": "8c01b657cce8e90b5762d02fc5feb93c42e390a2",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "tsconfig.json",
+          "blob": "6825737b7f5ca48cb1edae2dabece4849e9b3613",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "types/models.ts",
+          "blob": "27dad799712adbd7cecec922fe79fbc5f0c47940",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "vitest.config.ts",
+          "blob": "706b512f22f3c20c3b9d4c11641a2e6eb0dde16b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "vitest.setup.ts",
+          "blob": "872a6eadadf37d7fdd387726ab1883d5075a5bff",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/onegodian-history-api",
+      "revision": "e5484174160f5ae4320b177edbcc4125777b4a14",
+      "tree": "eb000030909879bfd81bcc022d9c7ff315c0c194",
+      "role": "external-integration",
+      "canonicalOrigin": null,
+      "purpose": "History API verification integration; independent service",
+      "trackedFileCount": 14,
+      "files": [
+        {
+          "path": ".gitignore",
+          "blob": "9a5acedff56aee2e6731a444d283bf6071c49bcc",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ab469064191311a98ce5be1be11ac815f6d3ce32",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "44818f35e0bab4b76009a6b4dec535bfbc7a709a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "package.json",
+          "blob": "b9624d5a6e6ebff851d75059798c14181e1336fd",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/routes/sign.js",
+          "blob": "bd012bb8dd439dbfd330bbf1f16a56a896e9d1e0",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/routes/timeline.js",
+          "blob": "e942fb33f8c134a9bf4d4f9a36bdc14b7194b855",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/routes/verify.js",
+          "blob": "1cf38e9b2db75328212c7f1876e5fe150b320300",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/server.js",
+          "blob": "3b41dc148c6e52f8d66df0a65a5478310abd6f32",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/services/otEngine.js",
+          "blob": "332ae353dfac5f543cf2b884d532b7f6db896eeb",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/services/qrvService.js",
+          "blob": "f6b872775cf81b76d8d52f6caeac24157b9a6d0e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/services/signatureService.js",
+          "blob": "c8f711d3983c97a053ffa0ab01a3cb188625246e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/services/timelineService.js",
+          "blob": "cf2622e61c84d3d24fabed536ae011c6b7a5bcc9",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/utils/canonicalize.js",
+          "blob": "4dfbf74a1b1d0f17dc6fed6d7ede8c86a7722bf5",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/utils/hash.js",
+          "blob": "448244b6632e689708ad6563b90d8d96584592e9",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-admin",
+      "revision": "a8a8c6065b09d52bfe13261b3fdeb6098ec6c130",
+      "tree": "ed63dbf77c345c59e2c92e838ce39852abfe68eb",
+      "role": "module-source",
+      "canonicalOrigin": null,
+      "purpose": "Admin operations specification and prototypes",
+      "trackedFileCount": 5,
+      "files": [
+        {
+          "path": ".gitignore",
+          "blob": "872d5f6c6f29794f4d9c1f40acd6a65fb9c39d6d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "34663cf1d9ac5187b0fab8c879cf153e2817d078",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "dashboard/app.js",
+          "blob": "be573ac2e57d3b985a86056d80af5bd54b219489",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "dashboard/index.html",
+          "blob": "d79260fef291abcc23548a8ea740e5e519b25d8a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "dashboard/styles.css",
+          "blob": "99fddb56997a17e03cbc51256b769dcf1fd73bdd",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-agent-demos",
+      "revision": "1fdbbc7f48cc77a895bda7cc0ee78d43fad298d5",
+      "tree": "cc3839f4f3faa3be80bcea1964d925c308a9a38d",
+      "role": "fixtures-and-examples",
+      "canonicalOrigin": null,
+      "purpose": "Agent integration demo examples",
+      "trackedFileCount": 7,
+      "files": [
+        {
+          "path": ".gitignore",
+          "blob": "9a5acedff56aee2e6731a444d283bf6071c49bcc",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ab469064191311a98ce5be1be11ac815f6d3ce32",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "efc9255f068d8997aa4511778df70035a8602eed",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "hiring-agent-demo/index.js",
+          "blob": "c616932d5de3a5642e43d4c106ffcd2dcfe8f838",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "hiring-agent-demo/package.json",
+          "blob": "c616932d5de3a5642e43d4c106ffcd2dcfe8f838",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "supply-chain-demo/index.js",
+          "blob": "579997d3177128a70ec8e8eed3421cb8fef88844",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "supply-chain-demo/package.json",
+          "blob": "7fc4c3295a8bfa9cd07d41431219b5aeed9a7e24",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-api",
+      "revision": "386b0ff09188e90cf2936977c6289306bd05a2e5",
+      "tree": "4ba6f0aff21d363ffa55e104bf3871816315cded",
+      "role": "canonical-runtime",
+      "canonicalOrigin": "https://api.qrv.network",
+      "purpose": "Canonical backend, registry, tenant authorization, audit and billing",
+      "trackedFileCount": 37,
+      "files": [
+        {
+          "path": ".env.example",
+          "blob": "257d9764c3934e2fa933cd2bf86aa70e1a994a59",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/build-integrity.yml",
+          "blob": "e3b4dd70897a5af066c23d70943a38249a1b96e8",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/production-ci.yml",
+          "blob": "7a308495208d08b95de83af374914b50623a378c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/production-readiness.yml",
+          "blob": "9f87ea14add393b9afb2a5632cc2fdabc77f81ab",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".gitignore",
+          "blob": "9a5acedff56aee2e6731a444d283bf6071c49bcc",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "COMMERCIALIZATION_BASELINE.md",
+          "blob": "44ad7493bed52ae738d7a562399dfcc8090d0026",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ab469064191311a98ce5be1be11ac815f6d3ce32",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "bb49df47a1c17ea2ecf308235d14037cbad238ce",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/CUSTOMER_BILLING_PORTAL.md",
+          "blob": "f551ac0dd43e29ed9b60929815c8e7ddab0c2dfb",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/ISSUER_TENANT_AUTHORIZATION.md",
+          "blob": "374eb1613d3103dbf43b19623ede8ff33b18cac3",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/MULTI_BUILDER_API_CONTRACT.md",
+          "blob": "c0093153def4c4f982233ee4a07d26408fb25953",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/PRODUCTION_API_GATE.md",
+          "blob": "e42783c0e4b1c2a2021edda2397e25b8b59ed30b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/QRV-BUILD-INTEGRITY-GATEWAY.md",
+          "blob": "89facc12e8ed2ce0dfb4541402c1477b785e89f1",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/RATE_LIMIT_SECURITY.md",
+          "blob": "d247a8ab2e3c9bc805f55c5353ee2cae9d0baf74",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/openapi.json",
+          "blob": "3e723d20179a2689b9be97cb1e0733574ec5d084",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "package.json",
+          "blob": "e074ce1fbe33397c082fffe711e3646f6125e9d4",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/acceptance-live.mjs",
+          "blob": "4a25c31117ec8ce03d376635d7d8030f73ff6801",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/build-integrity.mjs",
+          "blob": "06b119a4d0b32c5b24b9f468d3dda16cb417997c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/issuer-admin.mjs",
+          "blob": "cfbec3839971f184d5f3b8dd7bb1c55229988ed7",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/migrate.js",
+          "blob": "45722234f9d8c8de664e4bad29efcb4be09df211",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/test-billing-catalog.mjs",
+          "blob": "c78ca7843d3b529afeeed57a41f080b00e5f6f93",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/test-build-integrity.mjs",
+          "blob": "dd73e9dd8f242c180952b86dcfef10d4a0fd5ad2",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/test-customer-billing-portal.mjs",
+          "blob": "e4f77302f92917b5afa791965adbda80a529b389",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/test-openapi-contract.mjs",
+          "blob": "3819059d57b6b41236b934412e6bf5a8bc8375c5",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/test-payment-entitlements.mjs",
+          "blob": "3e531f329caea7b25ff0a1f5c645aec6c3500222",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/test-public-rate-limit.mjs",
+          "blob": "e3f3177824645c162f41b13302fa16b42fa6162c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/test-subscription-lifecycle.mjs",
+          "blob": "0457c1c6d40d7c86de038c62340d0a448af89d69",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/test-tenant-authorization.mjs",
+          "blob": "eb0e6af48a76fffee03e5e3ad87b6d870271b5b5",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "server.js",
+          "blob": "cc8543d3be6533dc894d12e7783adcb31a6b6fa5",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/billing-catalog.js",
+          "blob": "266a63aaa37c4906a3acd56c741d5474c39c7cc4",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/customer-billing-portal.js",
+          "blob": "bb5e00b98a6d34e07ecc343480c262ad20df8b62",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/issuer-authorization.js",
+          "blob": "e87ad1a94c2f16c405fab88728a472d1508ab6a5",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/payment-entitlements.js",
+          "blob": "0151dfb90257a401a8f217611691dabc85667424",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/public-rate-limit.js",
+          "blob": "7f1c9493924ccaf5dcb65e66eac86cab9ffeca10",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/subscription-lifecycle.js",
+          "blob": "ef78d680577fe7237df614c6bea5d24ad1ff8be3",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/tenant-registry.js",
+          "blob": "fb9ec4f81d8cc2a898e555327d7311254f157d03",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/trusted-proxies.js",
+          "blob": "44332c5ab3b237f95bdb16d73dc52dd7392599be",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-billing",
+      "revision": "23b60932cfb150aa741b5c7e5b2e6c7ff1abcc73",
+      "tree": "8f371ee22ab39868f15bc7eef4d8024b9b2131f8",
+      "role": "module-source",
+      "canonicalOrigin": null,
+      "purpose": "Plans and commercial source, canonical catalog belongs to API",
+      "trackedFileCount": 4,
+      "files": [
+        {
+          "path": ".gitignore",
+          "blob": "872d5f6c6f29794f4d9c1f40acd6a65fb9c39d6d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "COMMERCIALIZATION_BASELINE.md",
+          "blob": "48a86e5e6dd9449326f352baf828eff0a65e5564",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "PLANS.md",
+          "blob": "f43d01a0927ff61d1eb1cae758235ac853263bfd",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "ad5a18905fed28611ad419fa1612ff06b314cb6b",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-demo-records",
+      "revision": "454abd4df4453da81e7e984e8f3fcdc3acf24209",
+      "tree": "e5544b63372f78302896864f8b21bf36c385934e",
+      "role": "fixtures-and-examples",
+      "canonicalOrigin": null,
+      "purpose": "Fictional test fixtures; no evidence of live records",
+      "trackedFileCount": 6,
+      "files": [
+        {
+          "path": ".gitignore",
+          "blob": "872d5f6c6f29794f4d9c1f40acd6a65fb9c39d6d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "02622f0d95b291081dfc8163f958c9bc45ab5eb0",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "records/QRV-CERT-000001.json",
+          "blob": "b4b5f2ef95429f7646960de2629e5462a9a7b771",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "records/QRV-MEMBER-000001.json",
+          "blob": "f92d0d9a0b425941772866810b8bf103660bb01b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "records/QRV-PROD-CERT-000001.template.json",
+          "blob": "9b23c1ee429da90c3e90d75fd486f5a69f31aead",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "records/QRV-PRODUCT-000001.json",
+          "blob": "19f94d4483b978e2dd0424cedc860baed3f35ae0",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-developer-portal",
+      "revision": "469827f52a3853cbdb8d0d385220af2c3dec2071",
+      "tree": "199e64ea1a0eeb5210abf19394904ef6a78e8965",
+      "role": "reference-archive",
+      "canonicalOrigin": null,
+      "purpose": "Integration guides and developer UX source",
+      "trackedFileCount": 3,
+      "files": [
+        {
+          "path": ".gitignore",
+          "blob": "872d5f6c6f29794f4d9c1f40acd6a65fb9c39d6d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "QUICKSTART.md",
+          "blob": "2fc01fbac952f9f8cad81a0a2c41f23501ab693a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "4aa46bb911fbe7568da043803502034fe88719fb",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-docs",
+      "revision": "79659aecb1b76a52327ee8acf3bb65edbe54c982",
+      "tree": "57f38064e0af3f191efb784b2b6879dd117c70f2",
+      "role": "authority-source",
+      "canonicalOrigin": null,
+      "purpose": "Protocol and standards documentation",
+      "trackedFileCount": 8,
+      "files": [
+        {
+          "path": ".gitignore",
+          "blob": "9a5acedff56aee2e6731a444d283bf6071c49bcc",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "FRONTEND_PUBLISHING_STATUS.md",
+          "blob": "435ac80ebc5509941a086e45d23512695a4426b9",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ab469064191311a98ce5be1be11ac815f6d3ce32",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "c13c8ed59983fd7094adddc03251c62576721d1e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "VERIFICATION_STATUS_CONTRACT.md",
+          "blob": "d14b1cb99e7256a93d383ffa1e14f847503b1f4e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/QRV_DOCUMENTATION.md",
+          "blob": "5b005b7747b699400b6c8aafd3c408453a634fd8",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/platform-roadmap.md",
+          "blob": "6eb9981ed21d78db628f79bb1dafbb114d1519ce",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "openapi.yaml",
+          "blob": "deb5f0580cf666c2c3596f51817f921629480074",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-explorer",
+      "revision": "c73d55bf03799256911fbf81158338b4094293b7",
+      "tree": "48fac0144a43b0f0eb80164cb5594db5ba0818cb",
+      "role": "reference-archive",
+      "canonicalOrigin": null,
+      "purpose": "Legacy explorer UX",
+      "trackedFileCount": 5,
+      "files": [
+        {
+          "path": ".env.example",
+          "blob": "b40dcd03e3a9c56be396e2931c9041c3c14a01b4",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".gitignore",
+          "blob": "872d5f6c6f29794f4d9c1f40acd6a65fb9c39d6d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "8295ea994e52b133baa8387ab59d9602c2d3c09b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "package.json",
+          "blob": "2745f8ffb2aeeaed9153fd7fbd65c3ce88102211",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "server.js",
+          "blob": "5ad793a1200006dcfde550e13dba8387c6f31828",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-infra",
+      "revision": "f51823dde04d52b11d2948a508a989c48181ea27",
+      "tree": "27fdfd34d8bfb90f6a7fda77aadd252346a13fcb",
+      "role": "authority-source",
+      "canonicalOrigin": null,
+      "purpose": "Production topology, deployment contract, acceptance tools",
+      "trackedFileCount": 12,
+      "files": [
+        {
+          "path": ".gitignore",
+          "blob": "872d5f6c6f29794f4d9c1f40acd6a65fb9c39d6d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "FRONTEND_CONVERGENCE_STATUS.md",
+          "blob": "062145a083541418848bc8507b91d001f4980561",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "PRODUCTION_ENVIRONMENT_CONTRACT.md",
+          "blob": "e94006ff05d6e2ad220fff859b738ae34867fdb2",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "PRODUCTION_RUNBOOK.md",
+          "blob": "18762b68f44a307530771dd20924eab25f3da650",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "14d7dc2c14a43e379048f5d07527bf46fa289db2",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "ROOT_DOMAIN_DELIVERY_RUNBOOK.md",
+          "blob": "4bf7758b4ad54eaa38881542e45e10679f62957a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "domains/qrv-network-routing-map.md",
+          "blob": "f193165973e4ad2939180960be67e194b3822ade",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "integrations/onegodian-remember-campaign-qrv.md",
+          "blob": "900fea3c9a16ee545c82d9880a7ed3fce109f820",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "network.manifest.json",
+          "blob": "ca17994631793900ddd3d8ec5d482e31c9ba0547",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "package.json",
+          "blob": "b70c1b4dfbd8e7c7a030c3901e9573ebdad564c5",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/acceptance-live.mjs",
+          "blob": "2579db4264f97e44426a93fabfc2ff8ef28bd7a8",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/audit-repo-family.mjs",
+          "blob": "a9d335a00878098cecbba48845ca34e5281d1a0d",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-marketing-site",
+      "revision": "b0660af958a1a3ba3be0df036e671a25ed4d5647",
+      "tree": "abe3fdddc85afcad228b1c9dff47769c725bcaaa",
+      "role": "reference-archive",
+      "canonicalOrigin": null,
+      "purpose": "Presentation/SEO source, not a competing runtime",
+      "trackedFileCount": 30,
+      "files": [
+        {
+          "path": ".env.example",
+          "blob": "710ad7bf09ff97bd918fdd214598b788c3b037cf",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".gitignore",
+          "blob": "872d5f6c6f29794f4d9c1f40acd6a65fb9c39d6d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "COMMERCIALIZATION_BASELINE.md",
+          "blob": "894fce26a5d5df0866e16f81c39e097a3836e98c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "CONSOLIDATION_STATUS.md",
+          "blob": "9c082eef8810e11d7ee1cd7e1271a40674dde2ef",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "CONTENT_STRATEGY.md",
+          "blob": "c06a27b40755a9d29dbc66cd324bdc6f98b4520b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "MIGRATION_STATUS.md",
+          "blob": "984f65560a187f47757294c74ad3d42b278d0204",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "a465536c2527b3d05506ca571ce2923ce3d9ec0d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/deployment-hostinger.md",
+          "blob": "4b5620afea38bf07151c4dfa8e116500e4c6688a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/environment.md",
+          "blob": "a5dd10033abf6be5d6916b587c5bbfb5998a1f9b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/pages.md",
+          "blob": "c5c4e570ee95f2823b7fc34f9c7473c80310d06b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "env.example",
+          "blob": "1d028d03cfdcf4e43cca19305e9acb6c5d3f238e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "index.html",
+          "blob": "9fa9de6026c2e4015bcd046dc3618cc15b1243f5",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "package.json",
+          "blob": "ac63b15c533ec20afa8a7d235d09ff81a8a7ef03",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "public/robots.txt",
+          "blob": "fc181117149cfa359e2530bad4a2617f6eadd5a1",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "public/site.webmanifest",
+          "blob": "4d90afc65e5fbde8b178495154ee251f35e2e241",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "public/sitemap.xml",
+          "blob": "ef547e66b0a18df58e9a7d145404a95fe6348a4b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "robots.txt",
+          "blob": "fc181117149cfa359e2530bad4a2617f6eadd5a1",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/build.mjs",
+          "blob": "fe389340d9db63e3fc02831ab5b8ded7c9ca7c9a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/check.mjs",
+          "blob": "d1cd13d53ef5104d458e0a6c3c0fefb68b32cbfb",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/source-only-start.mjs",
+          "blob": "62905e7fa763301f11830e2f204104bd1586e6c2",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/verify-sites-source.mjs",
+          "blob": "119f950bd947ddb10535c8ca17a62381522f2199",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "server.js",
+          "blob": "43a57ae95365c842ede23f72e1495c1f0a50ccd4",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sitemap.xml",
+          "blob": "caaf4ae8f136089b6d40dfae2fdf8ae5cf8ce6a5",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/qrv-global-verification/README.md",
+          "blob": "616af73e7eae5cb9efd9bd1dc1be6ac909a8e779",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/qrv-global-verification/site.manifest.json",
+          "blob": "085f5c5b69c584e4bda2a01be3cbe3653ceef67a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/App.jsx",
+          "blob": "41259414dba3cb9eb14c0db747da7167249659fb",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/config.js",
+          "blob": "a8956974b4186dc324cfda6e2bd908d6e096e51c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/main.jsx",
+          "blob": "4512f3b315187a3828c24ae55aa9653bd1655e4a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/styles.css",
+          "blob": "5562d31acf13777fac97b891565c1cacc34c5443",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "vite.config.js",
+          "blob": "0c27fc18a595f2562757200c72ac43f5dd58ac37",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-node",
+      "revision": "d3845036e0b8cf5124531ead604b5a7a91714afb",
+      "tree": "e3cd142d44f481ced5b218a62a91e33fcb7fe1b9",
+      "role": "canonical-runtime",
+      "canonicalOrigin": "https://qrv.network",
+      "purpose": "Public application, protected Express routes and issuer/session UX",
+      "trackedFileCount": 196,
+      "files": [
+        {
+          "path": ".agents/skills/qrv-api-sdk-engineer/SKILL.md",
+          "blob": "0de079f5a117e75ed9ba75a5bea5417c98a158ae",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".agents/skills/qrv-automated-qa-engineer/SKILL.md",
+          "blob": "0ba2cb2c639e270b9518bb7a4c8f31bd24960b49",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".agents/skills/qrv-commercial-platform-engineer/SKILL.md",
+          "blob": "c7b747783fa04b06ad26c2fb4c7c45c685566953",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".agents/skills/qrv-cryptographic-security-engineer/SKILL.md",
+          "blob": "ec6f72782bdd0a4b713b5185acd48ee2bdb12711",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".agents/skills/qrv-devops-release-engineer/SKILL.md",
+          "blob": "8017ad19962bdefe30936ef5240b50e670bc0867",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".agents/skills/qrv-documentation-standards-engineer/SKILL.md",
+          "blob": "e0ee57203ac6174a9ac645395a15c7976cab544d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".agents/skills/qrv-issuer-portal-engineer/SKILL.md",
+          "blob": "1d8cf99aa24a27f5834c3d99f599d8a7692ec963",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".agents/skills/qrv-platform-architecture-engineer/SKILL.md",
+          "blob": "036e97360369f0ff281795cfac46a1d6593b5013",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".agents/skills/qrv-postgresql-registry-engineer/SKILL.md",
+          "blob": "9dd03951f90ffddb08880c395635ca31f9ec9508",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".agents/skills/qrv-production-failure-investigator/SKILL.md",
+          "blob": "5dcf4002cf5a9f2fe7ab9294c3a75c335e4307f7",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".agents/skills/qrv-verification-protocol-engineer/SKILL.md",
+          "blob": "9e6fe3b162b5cd2f3dea6bf24dea4c801cbb58d6",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".agents/skills/qrv-wallet-credential-engineer/SKILL.md",
+          "blob": "f730e5b2172b9cb3a1491cf30ae68a7706b69c02",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".env.example",
+          "blob": "113c32b3f0bdd286935699ecbc352bec1dcffd2f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/build-integrity.yml",
+          "blob": "9a1ce8de0ee69e25c4c79f3f949d3e1b13648a53",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/development-lanes.yml",
+          "blob": "534199f3bfeb5cbb8e796ff6e4a3824fb37ce6c2",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/live-production-acceptance.yml",
+          "blob": "770eb7a50446cae09d49e923af9e41f37218c2ac",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/production-ci.yml",
+          "blob": "68b9105145418ea800e974b70217c38b94aeedef",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/production-readiness.yml",
+          "blob": "9e30b85475ec6d1c10964e562aa121d6964f59c6",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".gitignore",
+          "blob": "9a5acedff56aee2e6731a444d283bf6071c49bcc",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "AGENTS.md",
+          "blob": "68d23b100d7576075812c972b3f3f513797c41b9",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ab469064191311a98ce5be1be11ac815f6d3ce32",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "PRODUCTION_COMMAND.md",
+          "blob": "cb294c07788e5f7dd4ede76de79fd9b89973ba31",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "555bddea1c91b3a137676ea08cc0be85f6fb2de4",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "bun.lock",
+          "blob": "b3299553b7fbd51a5e86c7a1ffe842267fd4c2f0",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "config/development-lanes.json",
+          "blob": "2a9522e82a0ad4d48b6f6fa9ecf17ead728149fd",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "config/routes.manifest.json",
+          "blob": "f93c56854e34180b47445f5791312b984ceb7636",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "config/site.manifest.json",
+          "blob": "d554dc871f2bebcac83fd6224167c8cf4a254e6f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/BUILD_REPAIR_2026-11-14.md",
+          "blob": "607b10e0518d53d51020423632a8d7c4fd418a78",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/CANONICAL_DELIVERY.md",
+          "blob": "cde37167c7342c47555542164e5f447df087ff10",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/COMMERCIALIZATION_BASELINE.md",
+          "blob": "bfd7fd45938b11df45be9f3e021a6ef95a3ad2c0",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/CONTENT_STRATEGY.md",
+          "blob": "bef6441c8ef2065de2f9abd585bd17e7fa02a171",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/FOUNDING_ISSUER_PILOT_PROGRAM.md",
+          "blob": "8192f0d4328413fb70b7552a4b1d1bab68857ce5",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/GPT_SITES_SOURCE_IMPORT_2026-10-11.md",
+          "blob": "fe65a0c8194f6d16ab2a06e9e3046a51f928f7fe",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/HOSTINGER_DEPLOYMENT.md",
+          "blob": "e1f906b79fec2403af58ce729366982d2af6564c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/LIVE_SITE_GPT_SITES_CONTENT_INTEGRATION_2026-10-10.md",
+          "blob": "b0fa4af6da539e8ce759e81343348f703b4dc0ef",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/MULTI_BUILDER_DEVELOPMENT.md",
+          "blob": "859d519e9749a1510907e85f51696d06de4e646b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/PAGES.md",
+          "blob": "6f372cd40ce22a6e5b3608ba8a8069a8b04fbed0",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/PRODUCTION_ACCEPTANCE_2026-09-05.md",
+          "blob": "3f841868be0d7e94dcf920301934c69db0136e1b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/PRODUCTION_ACCEPTANCE_FAILURE_2026-10-11.md",
+          "blob": "e7b7297dc27a5547424a919d507c21626f51f620",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/PRODUCTION_BLOCKERS_2026-10-11.md",
+          "blob": "e4886c6ceda890fedd746647a39a0619a133ba0a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/PRODUCTION_CONSOLIDATION_2026-10-11.md",
+          "blob": "fc34ab5985d8a68b4a6be8f48a07e5724b3c5ed2",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/PRODUCTION_CONTENT_MAP.md",
+          "blob": "6ed3e53be97a6da586d9c69e2b2242b92c4a9fc3",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/PRODUCTION_RUNTIME_RELEASE.md",
+          "blob": "53435d9c18f23a9178c8ab72fe9053231829b366",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/PRODUCTION_SITEMAP.md",
+          "blob": "d1d7fe5c99cc6ed9ec36206cbe004a9cf738649a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/PRODUCTION_SKILLS_AND_RELEASE_GATES.md",
+          "blob": "5a02d83cded1fbe39d795130577f7bad2bb56671",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/QRV-BUILD-INTEGRITY-GATEWAY.md",
+          "blob": "59c9a4b2d7394864462bf69d05902699a8225756",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/QRV_MARKETING_SITE_CONSOLIDATION.md",
+          "blob": "411e0ab725aeb8b07660d2c5a09792320c53313b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/QRV_PLATFORM_P0.md",
+          "blob": "0b6416192fa01277e855a31f44d9d7d54056100e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/QRV_SITE_SOURCE_IMPORT_2026-10-11.md",
+          "blob": "b636e0e58e70bd0e910db4cadc71794fea2cc6a0",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/RATE_LIMIT_SECURITY.md",
+          "blob": "d247a8ab2e3c9bc805f55c5353ee2cae9d0baf74",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/README-RUNTIME.md",
+          "blob": "b2a4ec1366c41fc9391f79b4ab45ba4ca4cad235",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/RUNTIME_CONVERGENCE_ACCEPTANCE.md",
+          "blob": "b8ceb17cb70555fcbb391db5b827a97d02830ec1",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/RUNTIME_CONVERGENCE_CHANGELOG.md",
+          "blob": "96690a75caebd55d2d2e76f12c3bd96ea239066f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/RUNTIME_CONVERGENCE_NOTES.md",
+          "blob": "c28c56cfa24e68fb7d3db899659f4dbf32677475",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/RUNTIME_CONVERGENCE_TESTS.md",
+          "blob": "bf21e8dc6ec4c60d566ecd563df8de1a5878d04b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/SITES_FRONTEND_CONVERGENCE.md",
+          "blob": "fc0fae709a2451aebd7c8b6925654d24f7655336",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/SITES_SOURCE_SYNC.md",
+          "blob": "1a82972298e6bca5399f2dcd7f6ce4aed82df4e6",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/SITES_V12_PARITY_REVIEW_2026-10-22.md",
+          "blob": "afee0aa48b2e6fa19c1994b1e16970bdcd866f2d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/SPA_RUNTIME_BOUNDARY.md",
+          "blob": "ecd665fbccdb327ee050a021e5e036376ed466b9",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "firebase-applet-config.json",
+          "blob": "710095c3ad115601b7a701f25a89f3c3c311860c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "firebase-blueprint.json",
+          "blob": "854f8f61a2451c4fc137c4021d8cc88a64aea4bd",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "firestore.rules",
+          "blob": "b39dd8c3521959dbf7cc27e56dc52414c49f11a7",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "metadata.json",
+          "blob": "f493b29fcf5529489fa5e834a8200b5ef56f3eae",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "package-lock.json",
+          "blob": "c4eba92ca4384ae1fba5525ca4a3149a35b0a496",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "package.json",
+          "blob": "480af200989c35442889e5710bc0af73abda981d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "public/robots.txt",
+          "blob": "8d55ebd0c4cfd93e12a743a7509b230818b0ca80",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "public/site.webmanifest",
+          "blob": "7257dcc8cc096bc801a70dd6667fa03058b4a5bc",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "public/sitemap.xml",
+          "blob": "05c07c031a8967dce43ba8cbdbf57d067a213e4f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/build-integrity.mjs",
+          "blob": "06b119a4d0b32c5b24b9f468d3dda16cb417997c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/check-development-lanes.mjs",
+          "blob": "c49156ede183f1155f83f58115517b630666198c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/check-dist.mjs",
+          "blob": "cd0e324cc74f6814cd11fcba875282148b5a421d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/check-grpc-resolutions.mjs",
+          "blob": "4f174becc5bd8b245856e8b0a11a708821adb04d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/check-production-sitemap.mjs",
+          "blob": "72b66f438263902672f893ba08c2285a83572696",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/check-production-skills.mjs",
+          "blob": "9a810fca3c726eb4f876462c61dfdbab79628d9c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/check-site-import.mjs",
+          "blob": "21a994c04e3aa8bbc109319efb35f284daaa94ef",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/check-web.mjs",
+          "blob": "a7bb9c685c9499c5875e0474e316720fd0cc8694",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/dev-lane.mjs",
+          "blob": "9d1d91d780388c4f90d583878629ea0eebd97e67",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/live-acceptance.mjs",
+          "blob": "f0daa80a2da5e7c1efa1eb5bc365efa0c6ddaf7e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/test-build-integrity.mjs",
+          "blob": "dd73e9dd8f242c180952b86dcfef10d4a0fd5ad2",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/test-developer-examples.mjs",
+          "blob": "4ef062cddb9faaf655d80cf6ab758bf77567e842",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/test-failclosed-verification.mjs",
+          "blob": "f0136555f95907aed41259df7e50d9fac5b901bd",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/test-rate-limit.mjs",
+          "blob": "d6f95c3c1708ac82142df427a3156bd183b0ff84",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/test-spa-routing.mjs",
+          "blob": "51ccdf4358406ee8f46c6569c420b4d6f3852c05",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/test-wallet.mjs",
+          "blob": "ee375da86a456adb952bcbca11f73f927d9779d3",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "server.js",
+          "blob": "5a2328956d57018a41f3d677f4206d49416cc02c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-infra/.gitignore",
+          "blob": "872d5f6c6f29794f4d9c1f40acd6a65fb9c39d6d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-infra/FRONTEND_CONVERGENCE_STATUS.md",
+          "blob": "062145a083541418848bc8507b91d001f4980561",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-infra/PRODUCTION_ENVIRONMENT_CONTRACT.md",
+          "blob": "e94006ff05d6e2ad220fff859b738ae34867fdb2",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-infra/PRODUCTION_RUNBOOK.md",
+          "blob": "18762b68f44a307530771dd20924eab25f3da650",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-infra/README.md",
+          "blob": "14d7dc2c14a43e379048f5d07527bf46fa289db2",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-infra/ROOT_DOMAIN_DELIVERY_RUNBOOK.md",
+          "blob": "4bf7758b4ad54eaa38881542e45e10679f62957a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-infra/SOURCE_IMPORT_MANIFEST.json",
+          "blob": "1222a96a6859e242abec770433e4584d4e44094e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-infra/domains/qrv-network-routing-map.md",
+          "blob": "f193165973e4ad2939180960be67e194b3822ade",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-infra/integrations/onegodian-remember-campaign-qrv.md",
+          "blob": "900fea3c9a16ee545c82d9880a7ed3fce109f820",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-infra/network.manifest.json",
+          "blob": "ca17994631793900ddd3d8ec5d482e31c9ba0547",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-infra/package.json",
+          "blob": "b70c1b4dfbd8e7c7a030c3901e9573ebdad564c5",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-infra/scripts/acceptance-live.mjs",
+          "blob": "2579db4264f97e44426a93fabfc2ff8ef28bd7a8",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-infra/scripts/audit-repo-family.mjs",
+          "blob": "a9d335a00878098cecbba48845ca34e5281d1a0d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/.env.example",
+          "blob": "710ad7bf09ff97bd918fdd214598b788c3b037cf",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/.gitignore",
+          "blob": "872d5f6c6f29794f4d9c1f40acd6a65fb9c39d6d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/COMMERCIALIZATION_BASELINE.md",
+          "blob": "894fce26a5d5df0866e16f81c39e097a3836e98c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/CONSOLIDATION_STATUS.md",
+          "blob": "9c082eef8810e11d7ee1cd7e1271a40674dde2ef",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/CONTENT_STRATEGY.md",
+          "blob": "c06a27b40755a9d29dbc66cd324bdc6f98b4520b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/MIGRATION_STATUS.md",
+          "blob": "984f65560a187f47757294c74ad3d42b278d0204",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/README.md",
+          "blob": "a465536c2527b3d05506ca571ce2923ce3d9ec0d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/SOURCE_IMPORT_MANIFEST.json",
+          "blob": "f8ba99d04a06613519a4422d095429711e39f89d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/docs/deployment-hostinger.md",
+          "blob": "4b5620afea38bf07151c4dfa8e116500e4c6688a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/docs/environment.md",
+          "blob": "a5dd10033abf6be5d6916b587c5bbfb5998a1f9b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/docs/pages.md",
+          "blob": "c5c4e570ee95f2823b7fc34f9c7473c80310d06b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/env.example",
+          "blob": "1d028d03cfdcf4e43cca19305e9acb6c5d3f238e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/index.html",
+          "blob": "9fa9de6026c2e4015bcd046dc3618cc15b1243f5",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/package.json",
+          "blob": "ac63b15c533ec20afa8a7d235d09ff81a8a7ef03",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/public/robots.txt",
+          "blob": "fc181117149cfa359e2530bad4a2617f6eadd5a1",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/public/site.webmanifest",
+          "blob": "4d90afc65e5fbde8b178495154ee251f35e2e241",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/public/sitemap.xml",
+          "blob": "ef547e66b0a18df58e9a7d145404a95fe6348a4b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/robots.txt",
+          "blob": "fc181117149cfa359e2530bad4a2617f6eadd5a1",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/scripts/build.mjs",
+          "blob": "fe389340d9db63e3fc02831ab5b8ded7c9ca7c9a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/scripts/check.mjs",
+          "blob": "d1cd13d53ef5104d458e0a6c3c0fefb68b32cbfb",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/scripts/source-only-start.mjs",
+          "blob": "62905e7fa763301f11830e2f204104bd1586e6c2",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/scripts/verify-sites-source.mjs",
+          "blob": "119f950bd947ddb10535c8ca17a62381522f2199",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/server.js",
+          "blob": "43a57ae95365c842ede23f72e1495c1f0a50ccd4",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/sitemap.xml",
+          "blob": "caaf4ae8f136089b6d40dfae2fdf8ae5cf8ce6a5",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/sites/qrv-global-verification/README.md",
+          "blob": "616af73e7eae5cb9efd9bd1dc1be6ac909a8e779",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/sites/qrv-global-verification/site.manifest.json",
+          "blob": "085f5c5b69c584e4bda2a01be3cbe3653ceef67a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/src/App.jsx",
+          "blob": "41259414dba3cb9eb14c0db747da7167249659fb",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/src/config.js",
+          "blob": "a8956974b4186dc324cfda6e2bd908d6e096e51c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/src/main.jsx",
+          "blob": "4512f3b315187a3828c24ae55aa9653bd1655e4a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/src/styles.css",
+          "blob": "5562d31acf13777fac97b891565c1cacc34c5443",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-marketing-site/vite.config.js",
+          "blob": "0c27fc18a595f2562757200c72ac43f5dd58ac37",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/.env.example",
+          "blob": "d34651e93ba51e1b20e7eae3a3e4ed1e1c8fdc0d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/COMMERCIALIZATION_BASELINE.md",
+          "blob": "ad2fe98b9ece0343dc89ef7825813cf16344508f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/README.md",
+          "blob": "44b84ef329fe320303b6ab690a68a68d24f7239f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/SOURCE_IMPORT_MANIFEST.json",
+          "blob": "0550a41671bd98a6b0fe4d6b508f31514cf37557",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/agents/registry-agent/registry.agent.ts",
+          "blob": "4673a2cf87f4e4b074b78d2c1c4087a3a45681fe",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/agents/runtime/agent-dispatcher.ts",
+          "blob": "e1d06114c8f22ac52f389467d921ec9bebb9f571",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/agents/runtime/agent-registry.ts",
+          "blob": "6235bb0ea17c546379152a27d724674d6c7390d6",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/agents/runtime/init.ts",
+          "blob": "4c0d051300dbcc29e405cc1ac315c7fb5996a379",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/agents/runtime/task-processor.ts",
+          "blob": "496efab5d2a67cee3d8567c57939742b86696048",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/agents/verification-agent/verification.agent.ts",
+          "blob": "d13bd189bb940daab03865f70fd42c509336e03a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/api/agent/agent.controller.ts",
+          "blob": "f1df15114999c6f1ecdcf4525e44ad2c2d3a0f7e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/api/controllers/batch.controller.ts",
+          "blob": "1f85c3540f8650495b1289cd3acbe204a8c80fe3",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/api/controllers/registry.controller.ts",
+          "blob": "6d9b945b6b535a9b4128a0a6f9b4e03b3d41b731",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/api/controllers/verification.controller.ts",
+          "blob": "573b12d23c65c86833b1fdb8ea976811a4099e85",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/api/controllers/webhook.controller.ts",
+          "blob": "46e894a5f4bc76e184346a4cd547b2d68706ec59",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/api/controllers/webhook.delivery.ts",
+          "blob": "74e4a39a621d4e516de8f448e32b06b1add545c0",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/api/routes/batch.routes.ts",
+          "blob": "ff393f20e6832b38e70f433bb11733d46201bf56",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/api/routes/registry.routes.ts",
+          "blob": "d223ce85d438cb0ff1be481fffb993da8f225924",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/api/routes/verification.routes.ts",
+          "blob": "0296c9c454147b568bb7ea0c05c8c6a58ef03417",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/api/routes/webhook.routes.ts",
+          "blob": "e2cc6b27ff34339f428797f90cc485a2b94207ff",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/package.json",
+          "blob": "68c04ff58e2eb1b66c3e9ac2dbc286c9e0bb4ec7",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/scripts/migrate.js",
+          "blob": "49cf52c1b365b9e23a37cf1dc8c19eea11f43d00",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/sdk/javascript/qrv-sdk.js",
+          "blob": "dc69bf968f77e46ed33ef0e0dcc8a0d901df9fe1",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/security/webhooks/signature.ts",
+          "blob": "5194f939e1453361aa71bb40fe9eff792f3732d1",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/server.js",
+          "blob": "713ba2ed7a53d63469b0dc73f968fc444c240515",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/services/redis-queue.service.ts",
+          "blob": "d2035299aefa2684eb4814ac45e92498e4374310",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/services/webhook-queue.service.ts",
+          "blob": "b89e611bb5ed61d18416cd10ef36b703b66e604d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/src/app.ts",
+          "blob": "4a6adea94ef6ba6c0550d2ccb20296b27e87d86f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/src/middleware/auth.middleware.ts",
+          "blob": "795d72909269a0c0c88b71afe630746552c43596",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/src/middleware/error.middleware.ts",
+          "blob": "b03a36d041e44facb5544f67e34aa37a7918a71f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/src/middleware/rateLimit.middleware.ts",
+          "blob": "809bb01a2a6bef5506b0fc5da7ec1569cc0cbe5f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/src/routes.ts",
+          "blob": "2fe5023bccfce53e8bc53c3841068ffbb0221387",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/src/server.js",
+          "blob": "550db770c75a2f02c09ec484fcac5dc3b99eda90",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/src/server.ts",
+          "blob": "28a2a6877698af2003701135216f7dbeb8ce5b9e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/imports/qrv-registry/workers/webhook.worker.ts",
+          "blob": "7bc4874e5ddce488d231739f7ed712bac257923f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/qrv-global-verification/README.md",
+          "blob": "1bf7aafb9bc6257fee783ce9c452e4316196d1d4",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sites/qrv-global-verification/site.manifest.json",
+          "blob": "ca0494a03f1eb6d33e29abe5000d0a26a9471e6f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "skills/qrv/README.md",
+          "blob": "fe587ad1ab87ea5a3c8aad65f2caacd4c4625ce9",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "skills/qrv/manifest.json",
+          "blob": "80275a811d60e592c9538ce1bc1bf012a4182e07",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/developer-pages.js",
+          "blob": "d4ba444a3154c6c9af5ca0e44c669751a9add14a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/editorial-pages.js",
+          "blob": "72c10618f91fe366ee3f9c2358fb29470bc39f70",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/limiter-options.js",
+          "blob": "2237ab9cf827bd924cefe7637bf2f71888c22b9d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/services/qrvApiService.js",
+          "blob": "90bbbd38378aebce35a3588318d03365af587743",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/trusted-proxies.js",
+          "blob": "44332c5ab3b237f95bdb16d73dc52dd7392599be",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/verification.js",
+          "blob": "424518cbcd759348c6ee0aecb5829cd8629e579a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/App.jsx",
+          "blob": "0dbba7bf05a3799b9c625c3e59cdd54c7c8ce537",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/Wallet.jsx",
+          "blob": "02800a104263164bf5a7a6f30921039dbfbe4258",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/components/AuthModal.jsx",
+          "blob": "0ac3d321609258bcec6afe3fe257e29830bd4eec",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/components/InspectorBookmarks.jsx",
+          "blob": "ab8d2c3ddcd3e07f05c1f9c33059dec2dbb73b5a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/components/LiveActivityGraph.jsx",
+          "blob": "e8710c6bf13eaa9a9a71d3b047e1ea2a9c13ae4b",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/components/RecentVerificationHistory.jsx",
+          "blob": "f8bd551e083720de61b06f2ca448858904985bb4",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/components/UserProfileModal.jsx",
+          "blob": "9b5182c85c89dc95f737f1436e578af9697668a6",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/config.js",
+          "blob": "88fdb8acd1c91881ee5ef35f4c5fe37b589c0f56",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/firebase.js",
+          "blob": "242ac0f56c627c09102928d73fbcd90afdaace01",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/index.html",
+          "blob": "66fdfa549231478bde70ea92a70d1f9e160c9ff4",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/legacy-sites/App.jsx",
+          "blob": "41259414dba3cb9eb14c0db747da7167249659fb",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/legacy-sites/config.js",
+          "blob": "a8956974b4186dc324cfda6e2bd908d6e096e51c",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/legacy-sites/main.jsx",
+          "blob": "4512f3b315187a3828c24ae55aa9653bd1655e4a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/legacy-sites/styles.css",
+          "blob": "5562d31acf13777fac97b891565c1cacc34c5443",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/main.jsx",
+          "blob": "b93a77d1fbb358e2163f5a1ade9273620918b619",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/public/qrv-logo.svg",
+          "blob": "9ae09d087c6f180a4465b02e24bdd84e5046a7ed",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/public/robots.txt",
+          "blob": "8d55ebd0c4cfd93e12a743a7509b230818b0ca80",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/public/site.webmanifest",
+          "blob": "4d90afc65e5fbde8b178495154ee251f35e2e241",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/public/sitemap.xml",
+          "blob": "17376df8efc84eb19bc47d22c46e4e85e85e317e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/styles.css",
+          "blob": "8fbcc5e35d2afb0d19326f77f175a3a2dc3c4c0a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/web/wallet.js",
+          "blob": "17eff306b8b0367ebfc0eed189a38c59c4f0db3e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "vite.config.js",
+          "blob": "fc691b5d75952ef80421170ad169d38e4559dec1",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-registry",
+      "revision": "144a85413c90e67c818e095a5cb3164b44928174",
+      "tree": "9d7a79b6b5f53b132fde8825f2c8cfff8eec29d5",
+      "role": "reference-archive",
+      "canonicalOrigin": null,
+      "purpose": "Historical registry, SDK, queues and webhook source; migrate only validated gaps",
+      "trackedFileCount": 34,
+      "files": [
+        {
+          "path": ".env.example",
+          "blob": "d34651e93ba51e1b20e7eae3a3e4ed1e1c8fdc0d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "COMMERCIALIZATION_BASELINE.md",
+          "blob": "ad2fe98b9ece0343dc89ef7825813cf16344508f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "44b84ef329fe320303b6ab690a68a68d24f7239f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "agents/registry-agent/registry.agent.ts",
+          "blob": "4673a2cf87f4e4b074b78d2c1c4087a3a45681fe",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "agents/runtime/agent-dispatcher.ts",
+          "blob": "e1d06114c8f22ac52f389467d921ec9bebb9f571",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "agents/runtime/agent-registry.ts",
+          "blob": "6235bb0ea17c546379152a27d724674d6c7390d6",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "agents/runtime/init.ts",
+          "blob": "4c0d051300dbcc29e405cc1ac315c7fb5996a379",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "agents/runtime/task-processor.ts",
+          "blob": "496efab5d2a67cee3d8567c57939742b86696048",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "agents/verification-agent/verification.agent.ts",
+          "blob": "d13bd189bb940daab03865f70fd42c509336e03a",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "api/agent/agent.controller.ts",
+          "blob": "f1df15114999c6f1ecdcf4525e44ad2c2d3a0f7e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "api/controllers/batch.controller.ts",
+          "blob": "1f85c3540f8650495b1289cd3acbe204a8c80fe3",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "api/controllers/registry.controller.ts",
+          "blob": "6d9b945b6b535a9b4128a0a6f9b4e03b3d41b731",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "api/controllers/verification.controller.ts",
+          "blob": "573b12d23c65c86833b1fdb8ea976811a4099e85",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "api/controllers/webhook.controller.ts",
+          "blob": "46e894a5f4bc76e184346a4cd547b2d68706ec59",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "api/controllers/webhook.delivery.ts",
+          "blob": "74e4a39a621d4e516de8f448e32b06b1add545c0",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "api/routes/batch.routes.ts",
+          "blob": "ff393f20e6832b38e70f433bb11733d46201bf56",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "api/routes/registry.routes.ts",
+          "blob": "d223ce85d438cb0ff1be481fffb993da8f225924",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "api/routes/verification.routes.ts",
+          "blob": "0296c9c454147b568bb7ea0c05c8c6a58ef03417",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "api/routes/webhook.routes.ts",
+          "blob": "e2cc6b27ff34339f428797f90cc485a2b94207ff",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "package.json",
+          "blob": "68c04ff58e2eb1b66c3e9ac2dbc286c9e0bb4ec7",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/migrate.js",
+          "blob": "49cf52c1b365b9e23a37cf1dc8c19eea11f43d00",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "sdk/javascript/qrv-sdk.js",
+          "blob": "dc69bf968f77e46ed33ef0e0dcc8a0d901df9fe1",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "security/webhooks/signature.ts",
+          "blob": "5194f939e1453361aa71bb40fe9eff792f3732d1",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "server.js",
+          "blob": "713ba2ed7a53d63469b0dc73f968fc444c240515",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "services/redis-queue.service.ts",
+          "blob": "d2035299aefa2684eb4814ac45e92498e4374310",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "services/webhook-queue.service.ts",
+          "blob": "b89e611bb5ed61d18416cd10ef36b703b66e604d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/app.ts",
+          "blob": "4a6adea94ef6ba6c0550d2ccb20296b27e87d86f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/middleware/auth.middleware.ts",
+          "blob": "795d72909269a0c0c88b71afe630746552c43596",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/middleware/error.middleware.ts",
+          "blob": "b03a36d041e44facb5544f67e34aa37a7918a71f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/middleware/rateLimit.middleware.ts",
+          "blob": "809bb01a2a6bef5506b0fc5da7ec1569cc0cbe5f",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/routes.ts",
+          "blob": "2fe5023bccfce53e8bc53c3841068ffbb0221387",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/server.js",
+          "blob": "550db770c75a2f02c09ec484fcac5dc3b99eda90",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/server.ts",
+          "blob": "28a2a6877698af2003701135216f7dbeb8ce5b9e",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "workers/webhook.worker.ts",
+          "blob": "7bc4874e5ddce488d231739f7ed712bac257923f",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-sdk",
+      "revision": "72d2bfe618b1252492ffe12825b04614fbdcaece",
+      "tree": "a990b08121f5cc2c6ca7d9f247ae75c99b7e234b",
+      "role": "module-source",
+      "canonicalOrigin": null,
+      "purpose": "SDK contracts and source workspace",
+      "trackedFileCount": 3,
+      "files": [
+        {
+          "path": ".gitignore",
+          "blob": "9a5acedff56aee2e6731a444d283bf6071c49bcc",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ab469064191311a98ce5be1be11ac815f6d3ce32",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "f7ecd49bc1340c653ce50a42087b77c537a4beb7",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-security",
+      "revision": "2ceac90126d81657caf60af26178ea919e96cf27",
+      "tree": "1607538edec95e557d55952bf6f0310bfcb76de6",
+      "role": "authority-source",
+      "canonicalOrigin": null,
+      "purpose": "Threat model and security requirements",
+      "trackedFileCount": 4,
+      "files": [
+        {
+          "path": ".gitignore",
+          "blob": "872d5f6c6f29794f4d9c1f40acd6a65fb9c39d6d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "COMMERCIALIZATION_BASELINE.md",
+          "blob": "58f8cac2f5a4a0b1c89356094cb61b716673ddc7",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "522fabb009b95f4b88b3cd2b783dea3f33226673",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "SECURITY.md",
+          "blob": "b2d260538921783be45365ec843d290b898558bd",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-status",
+      "revision": "c68808fb661dd6798f4df330f31a501a62207fb3",
+      "tree": "e74f7b540f5e3320d8cac802910b8174c632db1f",
+      "role": "reference-archive",
+      "canonicalOrigin": null,
+      "purpose": "Legacy status monitoring source",
+      "trackedFileCount": 6,
+      "files": [
+        {
+          "path": ".env.example",
+          "blob": "9ffcd42ff25094475af258720ec8d281113fd306",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": ".gitignore",
+          "blob": "872d5f6c6f29794f4d9c1f40acd6a65fb9c39d6d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "02b99fc2167e728f55ee3a08b11888d3f07c5fff",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "package.json",
+          "blob": "4d79b07f59c3323cfcf0a98f07c6e904489ab5ea",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "server.js",
+          "blob": "dba143340fe5465179bd6da5e26fabae6d0b0109",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "services.json",
+          "blob": "442385673bce37542c723b83c1edca6983cc39c5",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-verify",
+      "revision": "45b880186a1ccadd1269dda29afceedd1d053e09",
+      "tree": "231ad8408cebf1db40d4b365a1b5ad71c0cc345b",
+      "role": "reference-archive",
+      "canonicalOrigin": null,
+      "purpose": "Legacy verifier UX, compatibility tests",
+      "trackedFileCount": 11,
+      "files": [
+        {
+          "path": ".env.example",
+          "blob": "5ba20ba4a84676b58a0d77f27849a6b2d578b77d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "DEPLOYMENT.md",
+          "blob": "f4285d8846405fa1db297a9561fc6b50e1be8784",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "394fcbfff2edf2a8e9490a4f5afaf6b3f40555c7",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "docs/production-readiness.md",
+          "blob": "910daacbe819d7c89e1228b9dbbe1a6ca07ce162",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "env.example",
+          "blob": "8a13678bea8d69ea9be88d368b2cdbc2dd209d65",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "package.json",
+          "blob": "319a3f5a54f0156c4db7b7c6f19ace5444b7ff49",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/hostinger-start-check.mjs",
+          "blob": "55c73a4b2cbbede468b2e14fb61aa1f7b29ee70d",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/production-smoke.mjs",
+          "blob": "28b2beaa33f7d86e1396ab238a5d8250018ce7e4",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "scripts/verify-domain-smoke.mjs",
+          "blob": "84b1c1e430c4eb6d12ef8855cd2a212e7896ebdf",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "server.js",
+          "blob": "b93a0707bc57a04299f348ecfb4b1f79571c2023",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "src/pages/PublicVerifyPage.jsx",
+          "blob": "c14613008d12662262afd90ed4854753e6169e6d",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "repository": "ohi-stack/qrv-wallet",
+      "revision": "39d18e41d10d6917bcb89d2d913b933e74a0cd5a",
+      "tree": "7f1e714099abe189ab2f0037c46ba2de7f1ebb77",
+      "role": "module-source",
+      "canonicalOrigin": null,
+      "purpose": "Holder workspace requirements; no separate registry",
+      "trackedFileCount": 2,
+      "files": [
+        {
+          "path": ".gitignore",
+          "blob": "9a5acedff56aee2e6731a444d283bf6071c49bcc",
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "blob": "4ba231655565e3d40d99836bc044552e69e6b565",
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    }
+  ],
+  "archiveImports": [
+    {
+      "repo": "qrv-marketing-site",
+      "verifiedBlobs": 30
+    },
+    {
+      "repo": "qrv-infra",
+      "verifiedBlobs": 12
+    },
+    {
+      "repo": "qrv-registry",
+      "verifiedBlobs": 34
+    }
+  ]
+}
