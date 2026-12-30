@@ -1,62 +1,22 @@
-const SERVICES = [
-  { name: 'issuer', repo: 'issuer-qrv', required: ['REGISTRY_API_URL', 'ISSUER_ID', 'ISSUER_API_KEY', 'PUBLIC_VERIFY_BASE_URL'] },
-  { name: 'api', repo: 'qrv-api', required: ['REGISTRY_API_URL'] },
-  { name: 'verify', repo: 'qrv-verify', required: ['DATABASE_URL', 'APP_BASE_URL'] },
-  { name: 'registry', repo: 'qrv-registry', required: ['DATABASE_URL', 'REGISTRY_API_KEY'] }
-];
-
-const EXPECTED_HOSTS = [
-  'issuer.qrv.network',
-  'api.qrv.network',
-  'verify.qrv.network',
-  'registry.qrv.network'
-];
-
-function readEnv(name) {
-  return process.env[name] || '';
+// Validate the source inventory and canonical topology; never read or emit secret values.
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const inventory=JSON.parse(readFileSync(new URL('../repo-family.inventory.json',import.meta.url),'utf8'));
+const topology=JSON.parse(readFileSync(new URL('../network.manifest.json',import.meta.url),'utf8'));
+const repos=inventory.repositories;
+assert.equal(topology.runtimeNodeCount,2);
+assert.equal(new Set(repos.map(r=>r.repository)).size,repos.length);
+const runtime=repos.filter(r=>r.role==='canonical-runtime');
+assert.deepEqual(Object.fromEntries(runtime.map(r=>[r.canonicalOrigin,r.repository])),{
+ 'https://api.qrv.network':'ohi-stack/qrv-api',
+ 'https://qrv.network':'ohi-stack/qrv-node'
+});
+for(const repo of repos){
+ assert.match(repo.revision,/^[0-9a-f]{40}$/);
+ assert.match(repo.tree,/^[0-9a-f]{40}$/);
+ assert.equal(repo.files.length,repo.trackedFileCount);
+ assert.equal(new Set(repo.files.map(f=>f.path)).size,repo.files.length);
+ for(const file of repo.files){assert.match(file.blob,/^[0-9a-f]{40}$/);assert.ok(file.path&&!file.path.startsWith('/')&&!file.path.split('/').includes('..'));}
+ if(repo.role!=='canonical-runtime')assert.equal(repo.canonicalOrigin,null);
 }
-
-function mask(value) {
-  if (!value) return 'MISSING';
-  if (value.length <= 8) return 'SET';
-  return `${value.slice(0, 4)}...${value.slice(-4)}`;
-}
-
-function auditService(service) {
-  const missing = service.required.filter((key) => !readEnv(key));
-  return {
-    name: service.name,
-    repo: service.repo,
-    required: Object.fromEntries(service.required.map((key) => [key, mask(readEnv(key))])),
-    missing,
-    ok: missing.length === 0
-  };
-}
-
-function auditUrls() {
-  const values = Object.entries(process.env)
-    .filter(([key]) => key.startsWith('QRV_') || key.includes('URL'))
-    .map(([key, value]) => ({ key, value }));
-
-  const notes = [];
-  for (const host of EXPECTED_HOSTS) {
-    const found = values.some(({ value }) => String(value).includes(host));
-    notes.push({ host, referenced: found });
-  }
-  return notes;
-}
-
-const serviceResults = SERVICES.map(auditService);
-const report = {
-  service: 'qrv-repo-family-audit',
-  timestamp: new Date().toISOString(),
-  services: serviceResults,
-  hostReferences: auditUrls(),
-  ok: serviceResults.every((item) => item.ok)
-};
-
-console.log(JSON.stringify(report, null, 2));
-
-if (!report.ok) {
-  process.exitCode = 1;
-}
+console.log(JSON.stringify({scope:inventory.scope,repositoryCount:repos.length,trackedFiles:repos.reduce((n,r)=>n+r.trackedFileCount,0),runtimeNodes:runtime.map(r=>({repository:r.repository,origin:r.canonicalOrigin,revision:r.revision})),archiveImports:inventory.archiveImports,note:'Source snapshot only; does not certify deployments, credentials, database or verification results.'},null,2));
